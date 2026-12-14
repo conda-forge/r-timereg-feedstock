@@ -3,7 +3,7 @@
 
 package:
   name: r-timereg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dc87ff3785507c2f759cf876ba978f4795b3836d407be18b0630f2a451489b5f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
